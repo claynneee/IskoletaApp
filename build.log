@@ -1,0 +1,506 @@
+env: load .env
+env: export API_BASE_URL
+› Skipping dev server
+› Building app...
+Configuration on demand is an incubating feature.
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:processResources UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:processResources UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:shared:compileKotlin UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:compileJava NO-SOURCE
+> Task :gradle-plugin:shared:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:processResources NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:classes UP-TO-DATE
+> Task :gradle-plugin:shared:processResources NO-SOURCE
+> Task :gradle-plugin:shared:classes UP-TO-DATE
+> Task :gradle-plugin:shared:jar UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:jar UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:settings-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:jar UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:compileKotlin UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:classes UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:jar UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:react-native-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-module-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-module-gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:compileKotlin UP-TO-DATE
+> Task :expo-module-gradle-plugin:processResources UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:pluginDescriptors UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:processResources UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:compileKotlin UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:jar UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:react-native-gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:classes UP-TO-DATE
+> Task :expo-module-gradle-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:jar UP-TO-DATE
+> Task :expo-module-gradle-plugin:compileJava NO-SOURCE
+> Task :expo-module-gradle-plugin:classes UP-TO-DATE
+> Task :expo-module-gradle-plugin:jar UP-TO-DATE
+
+> Configure project :
+Adding extra maven repository: https://maven.google.com/
+[32m[ExpoRootProject][0m Using the following versions:
+  - buildTools:  [32m36.0.0[0m
+  - minSdk:      [32m24[0m
+  - compileSdk:  [32m36[0m
+  - targetSdk:   [32m36[0m
+  - ndk:         [32m27.1.12297006[0m
+  - kotlin:      [32m2.1.20[0m
+  - ksp:         [32m2.1.20-2.0.1[0m
+
+> Configure project :expo
+
+Using expo modules
+  - [32mexpo-constants[0m (18.0.9)
+  - [32mexpo-health-connect[0m (0.1.0)
+  - [32mexpo-modules-core[0m (3.0.21)
+  - [33m[📦][0m [32mexpo-asset[0m (12.0.9)
+  - [33m[📦][0m [32mexpo-background-fetch[0m (14.0.7)
+  - [33m[📦][0m [32mexpo-device[0m (8.0.9)
+  - [33m[📦][0m [32mexpo-file-system[0m (19.0.17)
+  - [33m[📦][0m [32mexpo-font[0m (14.0.9)
+  - [33m[📦][0m [32mexpo-keep-awake[0m (15.0.7)
+  - [33m[📦][0m [32mexpo-linear-gradient[0m (15.0.7)
+  - [33m[📦][0m [32mexpo-linking[0m (8.0.8)
+  - [33m[📦][0m [32mexpo-task-manager[0m (14.0.7)
+  - [33m[📦][0m [32munimodules-app-loader[0m (6.0.7)
+
+
+> Task :react-native-community_datetimepicker:preBuild UP-TO-DATE
+> Task :expo-health-connect:preBuild UP-TO-DATE
+> Task :react-native-picker_picker:preBuild UP-TO-DATE
+> Task :expo-health-connect:preDebugBuild UP-TO-DATE
+> Task :react-native-community_datetimepicker:preDebugBuild UP-TO-DATE
+> Task :react-native-picker_picker:preDebugBuild UP-TO-DATE
+> Task :expo-modules-core:preBuild UP-TO-DATE
+> Task :expo-modules-core:preDebugBuild UP-TO-DATE
+> Task :app:generateAutolinkingNewArchitectureFiles
+> Task :expo-modules-core:writeDebugAarMetadata
+> Task :expo-health-connect:writeDebugAarMetadata
+> Task :react-native-picker_picker:writeDebugAarMetadata
+> Task :expo-modules-core:generateDebugResValues FROM-CACHE
+> Task :react-native-community_datetimepicker:generateDebugResValues FROM-CACHE
+> Task :react-native-community_datetimepicker:writeDebugAarMetadata
+> Task :app:generateAutolinkingPackageList
+> Task :expo-health-connect:generateDebugResValues FROM-CACHE
+> Task :app:generateCodegenSchemaFromJavaScript SKIPPED
+> Task :react-native-picker_picker:generateDebugResValues FROM-CACHE
+> Task :app:generateCodegenArtifactsFromSchema SKIPPED
+> Task :react-native-community_datetimepicker:generateDebugResources FROM-CACHE
+> Task :app:generateReactNativeEntryPoint
+> Task :expo-health-connect:generateDebugResources FROM-CACHE
+> Task :app:preBuild
+> Task :app:preDebugBuild
+> Task :expo-modules-core:generateDebugResources FROM-CACHE
+> Task :react-native-picker_picker:generateDebugResources FROM-CACHE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:generateDebugBuildConfig
+> Task :expo-health-connect:packageDebugResources FROM-CACHE
+> Task :react-native-community_datetimepicker:packageDebugResources FROM-CACHE
+> Task :expo-modules-core:packageDebugResources FROM-CACHE
+> Task :react-native-community_datetimepicker:extractDeepLinksDebug FROM-CACHE
+> Task :expo-modules-core:extractDeepLinksDebug FROM-CACHE
+> Task :app:generateDebugResValues FROM-CACHE
+> Task :expo-health-connect:extractDeepLinksDebug FROM-CACHE
+> Task :react-native-reanimated:assertMinimalReactNativeVersionTask
+> Task :react-native-reanimated:assertNewArchitectureEnabledTask SKIPPED
+> Task :react-native-worklets:assertMinimalReactNativeVersionTask
+> Task :react-native-worklets:assertNewArchitectureEnabledTask SKIPPED
+> Task :react-native-community_datetimepicker:processDebugManifest FROM-CACHE
+> Task :react-native-picker_picker:packageDebugResources FROM-CACHE
+> Task :expo-modules-core:processDebugManifest FROM-CACHE
+> Task :expo-health-connect:processDebugManifest FROM-CACHE
+> Task :app:generateDebugResources
+> Task :react-native-picker_picker:extractDeepLinksDebug FROM-CACHE
+> Task :react-native-community_datetimepicker:compileDebugLibraryResources FROM-CACHE
+> Task :expo-modules-core:compileDebugLibraryResources FROM-CACHE
+> Task :expo-health-connect:compileDebugLibraryResources FROM-CACHE
+> Task :react-native-picker_picker:processDebugManifest FROM-CACHE
+> Task :react-native-picker_picker:compileDebugLibraryResources FROM-CACHE
+> Task :react-native-reanimated:assertWorkletsVersionTask
+> Task :app:packageDebugResources
+> Task :expo-modules-core:parseDebugLocalResources FROM-CACHE
+> Task :react-native-picker_picker:parseDebugLocalResources FROM-CACHE
+> Task :react-native-community_datetimepicker:parseDebugLocalResources FROM-CACHE
+> Task :expo-health-connect:parseDebugLocalResources FROM-CACHE
+> Task :app:parseDebugLocalResources
+> Task :expo-health-connect:generateDebugRFile FROM-CACHE
+> Task :expo-health-connect:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-health-connect:generateDebugBuildConfig FROM-CACHE
+> Task :app:createDebugCompatibleScreenManifests
+> Task :expo-health-connect:javaPreCompileDebug FROM-CACHE
+> Task :expo-modules-core:generateDebugRFile FROM-CACHE
+> Task :expo-modules-core:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:extractDeepLinksDebug FROM-CACHE
+> Task :expo-health-connect:mergeDebugShaders
+> Task :react-native-picker_picker:generateDebugRFile FROM-CACHE
+> Task :react-native-community_datetimepicker:generateDebugRFile FROM-CACHE
+> Task :expo-constants:createExpoConfig
+> Task :expo-constants:preBuild
+> Task :expo-constants:preDebugBuild
+> Task :app:javaPreCompileDebug FROM-CACHE
+> Task :react-native-picker_picker:generateDebugBuildConfig FROM-CACHE
+> Task :react-native-community_datetimepicker:generateDebugBuildConfig FROM-CACHE
+> Task :expo-health-connect:compileDebugShaders NO-SOURCE
+> Task :expo-health-connect:generateDebugAssets UP-TO-DATE
+> Task :expo-constants:writeDebugAarMetadata
+> Task :expo-modules-core:generateDebugBuildConfig FROM-CACHE
+> Task :react-native-picker_picker:javaPreCompileDebug FROM-CACHE
+> Task :expo-constants:generateDebugResValues FROM-CACHE
+> Task :app:mergeDebugShaders
+> Task :expo-health-connect:mergeDebugAssets
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :react-native-safe-area-context:generateCodegenSchemaFromJavaScript
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :react-native-community_datetimepicker:javaPreCompileDebug FROM-CACHE
+> Task :expo-constants:generateDebugResources FROM-CACHE
+> Task :app:desugarDebugFileDependencies FROM-CACHE
+> Task :react-native-vector-icons:generateCodegenSchemaFromJavaScript
+> Task :expo-health-connect:mergeDebugJniLibFolders
+> Task :expo-health-connect:mergeDebugNativeLibs NO-SOURCE
+> Task :react-native-worklets:generateCodegenSchemaFromJavaScript
+> Task :expo-constants:packageDebugResources FROM-CACHE
+> Task :expo-constants:extractDeepLinksDebug FROM-CACHE
+> Task :expo-constants:processDebugManifest FROM-CACHE
+> Task :expo-constants:compileDebugLibraryResources FROM-CACHE
+> Task :expo-constants:parseDebugLocalResources FROM-CACHE
+> Task :expo-constants:generateDebugRFile FROM-CACHE
+> Task :expo-constants:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-constants:generateDebugBuildConfig FROM-CACHE
+> Task :expo-constants:javaPreCompileDebug FROM-CACHE
+> Task :react-native-async-storage_async-storage:generateCodegenSchemaFromJavaScript
+> Task :react-native-reanimated:generateCodegenSchemaFromJavaScript
+> Task :react-native-svg:generateCodegenSchemaFromJavaScript
+> Task :react-native-health-connect:generateCodegenSchemaFromJavaScript
+> Task :react-native-screens:generateCodegenSchemaFromJavaScript
+> Task :react-native-safe-area-context:generateCodegenArtifactsFromSchema
+> Task :react-native-safe-area-context:preBuild
+> Task :react-native-safe-area-context:preDebugBuild
+> Task :react-native-vector-icons:generateCodegenArtifactsFromSchema
+> Task :react-native-vector-icons:preBuild
+> Task :react-native-vector-icons:preDebugBuild
+> Task :react-native-worklets:generateCodegenArtifactsFromSchema
+> Task :expo:generatePackagesList
+> Task :expo:preBuild
+> Task :expo:preDebugBuild
+> Task :react-native-worklets:prepareWorkletsHeadersForPrefabs
+> Task :react-native-worklets:preBuild
+> Task :react-native-worklets:preDebugBuild
+> Task :react-native-async-storage_async-storage:generateCodegenArtifactsFromSchema
+> Task :react-native-async-storage_async-storage:preBuild
+> Task :react-native-async-storage_async-storage:preDebugBuild
+> Task :react-native-reanimated:generateCodegenArtifactsFromSchema
+> Task :react-native-screens:generateCodegenArtifactsFromSchema
+> Task :react-native-screens:preBuild
+> Task :react-native-screens:preDebugBuild
+> Task :react-native-screens:writeDebugAarMetadata
+> Task :expo:generateDebugResValues FROM-CACHE
+> Task :expo:generateDebugResources FROM-CACHE
+> Task :react-native-reanimated:prepareReanimatedHeadersForPrefabs
+> Task :react-native-reanimated:preBuild
+> Task :react-native-reanimated:preDebugBuild
+> Task :expo:packageDebugResources FROM-CACHE
+> Task :react-native-async-storage_async-storage:generateDebugResValues FROM-CACHE
+> Task :react-native-async-storage_async-storage:generateDebugResources FROM-CACHE
+> Task :expo-constants:mergeDebugShaders
+> Task :react-native-reanimated:generateDebugResValues FROM-CACHE
+> Task :react-native-reanimated:generateDebugResources FROM-CACHE
+> Task :react-native-async-storage_async-storage:packageDebugResources FROM-CACHE
+> Task :react-native-reanimated:packageDebugResources FROM-CACHE
+> Task :react-native-safe-area-context:generateDebugResValues FROM-CACHE
+> Task :react-native-screens:generateDebugResValues FROM-CACHE
+> Task :react-native-safe-area-context:generateDebugResources FROM-CACHE
+> Task :react-native-safe-area-context:packageDebugResources FROM-CACHE
+> Task :react-native-screens:generateDebugResources FROM-CACHE
+> Task :react-native-vector-icons:generateDebugResValues FROM-CACHE
+> Task :react-native-vector-icons:generateDebugResources FROM-CACHE
+> Task :react-native-vector-icons:packageDebugResources FROM-CACHE
+> Task :react-native-screens:packageDebugResources FROM-CACHE
+> Task :react-native-worklets:generateDebugResValues FROM-CACHE
+> Task :expo:extractDeepLinksDebug FROM-CACHE
+> Task :react-native-worklets:generateDebugResources FROM-CACHE
+> Task :react-native-worklets:packageDebugResources FROM-CACHE
+> Task :react-native-async-storage_async-storage:extractDeepLinksDebug FROM-CACHE
+> Task :expo:processDebugManifest FROM-CACHE
+> Task :react-native-async-storage_async-storage:processDebugManifest FROM-CACHE
+> Task :react-native-safe-area-context:extractDeepLinksDebug FROM-CACHE
+> Task :react-native-reanimated:extractDeepLinksDebug FROM-CACHE
+> Task :react-native-safe-area-context:processDebugManifest FROM-CACHE
+> Task :react-native-reanimated:processDebugManifest FROM-CACHE
+> Task :react-native-health-connect:generateCodegenArtifactsFromSchema
+> Task :react-native-health-connect:preBuild
+> Task :react-native-health-connect:preDebugBuild
+> Task :react-native-screens:extractDeepLinksDebug FROM-CACHE
+> Task :react-native-vector-icons:extractDeepLinksDebug FROM-CACHE
+> Task :react-native-health-connect:generateDebugResValues FROM-CACHE
+> Task :react-native-screens:processDebugManifest FROM-CACHE
+> Task :react-native-health-connect:generateDebugResources FROM-CACHE
+> Task :react-native-vector-icons:processDebugManifest FROM-CACHE
+> Task :react-native-health-connect:packageDebugResources FROM-CACHE
+> Task :react-native-worklets:extractDeepLinksDebug FROM-CACHE
+> Task :expo:compileDebugLibraryResources FROM-CACHE
+> Task :react-native-health-connect:extractDeepLinksDebug FROM-CACHE
+> Task :expo:parseDebugLocalResources FROM-CACHE
+> Task :react-native-health-connect:processDebugManifest FROM-CACHE
+> Task :react-native-worklets:processDebugManifest FROM-CACHE
+> Task :react-native-svg:generateCodegenArtifactsFromSchema
+> Task :react-native-svg:preBuild
+> Task :react-native-async-storage_async-storage:compileDebugLibraryResources FROM-CACHE
+> Task :react-native-health-connect:compileDebugLibraryResources FROM-CACHE
+> Task :react-native-svg:preDebugBuild
+> Task :expo:generateDebugRFile FROM-CACHE
+> Task :react-native-reanimated:compileDebugLibraryResources FROM-CACHE
+> Task :react-native-async-storage_async-storage:parseDebugLocalResources FROM-CACHE
+> Task :react-native-health-connect:parseDebugLocalResources FROM-CACHE
+> Task :react-native-svg:generateDebugResValues FROM-CACHE
+> Task :react-native-health-connect:generateDebugRFile FROM-CACHE
+> Task :react-native-async-storage_async-storage:generateDebugRFile FROM-CACHE
+> Task :react-native-svg:generateDebugResources FROM-CACHE
+> Task :react-native-safe-area-context:compileDebugLibraryResources FROM-CACHE
+> Task :react-native-reanimated:parseDebugLocalResources FROM-CACHE
+> Task :react-native-safe-area-context:parseDebugLocalResources FROM-CACHE
+> Task :react-native-svg:packageDebugResources FROM-CACHE
+> Task :react-native-reanimated:generateDebugRFile FROM-CACHE
+> Task :react-native-svg:extractDeepLinksDebug FROM-CACHE
+> Task :react-native-safe-area-context:generateDebugRFile FROM-CACHE
+> Task :react-native-vector-icons:compileDebugLibraryResources FROM-CACHE
+> Task :react-native-screens:compileDebugLibraryResources FROM-CACHE
+> Task :react-native-svg:processDebugManifest FROM-CACHE
+> Task :react-native-vector-icons:parseDebugLocalResources FROM-CACHE
+> Task :react-native-screens:parseDebugLocalResources FROM-CACHE
+> Task :react-native-vector-icons:generateDebugRFile FROM-CACHE
+> Task :react-native-svg:compileDebugLibraryResources FROM-CACHE
+> Task :react-native-screens:generateDebugRFile FROM-CACHE
+> Task :expo:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :react-native-worklets:compileDebugLibraryResources FROM-CACHE
+> Task :react-native-svg:parseDebugLocalResources FROM-CACHE
+> Task :expo:generateDebugBuildConfig FROM-CACHE
+> Task :react-native-health-connect:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :react-native-worklets:parseDebugLocalResources FROM-CACHE
+> Task :react-native-svg:generateDebugRFile FROM-CACHE
+> Task :expo:javaPreCompileDebug FROM-CACHE
+> Task :react-native-health-connect:generateDebugBuildConfig FROM-CACHE
+> Task :react-native-async-storage_async-storage:generateDebugBuildConfig FROM-CACHE
+> Task :react-native-async-storage_async-storage:javaPreCompileDebug FROM-CACHE
+> Task :react-native-worklets:generateDebugRFile FROM-CACHE
+> Task :react-native-reanimated:generateDebugBuildConfig FROM-CACHE
+> Task :react-native-reanimated:javaPreCompileDebug FROM-CACHE
+> Task :react-native-worklets:generateDebugBuildConfig FROM-CACHE
+> Task :react-native-worklets:javaPreCompileDebug FROM-CACHE
+> Task :react-native-safe-area-context:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :react-native-safe-area-context:generateDebugBuildConfig FROM-CACHE
+> Task :expo:writeDebugAarMetadata
+> Task :react-native-screens:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :react-native-screens:generateDebugBuildConfig FROM-CACHE
+> Task :react-native-health-connect:writeDebugAarMetadata
+> Task :react-native-svg:generateDebugBuildConfig FROM-CACHE
+> Task :react-native-svg:javaPreCompileDebug FROM-CACHE
+> Task :react-native-vector-icons:generateDebugBuildConfig FROM-CACHE
+> Task :react-native-vector-icons:javaPreCompileDebug FROM-CACHE
+> Task :react-native-async-storage_async-storage:writeDebugAarMetadata
+> Task :expo-constants:compileDebugShaders NO-SOURCE
+> Task :expo-constants:generateDebugAssets UP-TO-DATE
+> Task :expo-constants:mergeDebugAssets
+> Task :react-native-reanimated:mergeDebugShaders
+> Task :react-native-reanimated:compileDebugShaders NO-SOURCE
+> Task :react-native-reanimated:generateDebugAssets UP-TO-DATE
+> Task :react-native-reanimated:mergeDebugAssets
+> Task :react-native-reanimated:processDebugJavaRes NO-SOURCE
+> Task :expo-constants:mergeDebugJniLibFolders
+> Task :expo-constants:mergeDebugNativeLibs NO-SOURCE
+> Task :expo-constants:copyDebugJniLibsProjectOnly
+> Task :expo-health-connect:copyDebugJniLibsProjectOnly
+> Task :react-native-worklets:writeDebugAarMetadata
+> Task :react-native-svg:writeDebugAarMetadata
+> Task :react-native-reanimated:writeDebugAarMetadata
+> Task :expo:mergeDebugShaders
+> Task :expo:compileDebugShaders NO-SOURCE
+> Task :expo:generateDebugAssets UP-TO-DATE
+> Task :expo:mergeDebugAssets
+> Task :react-native-safe-area-context:writeDebugAarMetadata
+> Task :react-native-vector-icons:writeDebugAarMetadata
+> Task :expo:mergeDebugJniLibFolders
+> Task :expo:mergeDebugNativeLibs NO-SOURCE
+> Task :react-native-reanimated:mergeDebugJniLibFolders
+> Task :expo:copyDebugJniLibsProjectOnly
+> Task :react-native-async-storage_async-storage:compileDebugJavaWithJavac FROM-CACHE
+> Task :react-native-async-storage_async-storage:bundleLibCompileToJarDebug
+> Task :react-native-async-storage_async-storage:mergeDebugShaders
+> Task :react-native-async-storage_async-storage:compileDebugShaders NO-SOURCE
+> Task :react-native-async-storage_async-storage:generateDebugAssets UP-TO-DATE
+> Task :react-native-async-storage_async-storage:mergeDebugAssets
+> Task :app:checkDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
+> Task :react-native-async-storage_async-storage:bundleLibRuntimeToJarDebug
+> Task :react-native-async-storage_async-storage:processDebugJavaRes NO-SOURCE
+> Task :react-native-async-storage_async-storage:bundleLibRuntimeToDirDebug
+> Task :app:checkDebugDuplicateClasses
+> Task :react-native-async-storage_async-storage:mergeDebugJniLibFolders
+> Task :react-native-async-storage_async-storage:mergeDebugNativeLibs NO-SOURCE
+> Task :react-native-async-storage_async-storage:copyDebugJniLibsProjectOnly
+> Task :react-native-picker_picker:compileDebugJavaWithJavac FROM-CACHE
+> Task :react-native-picker_picker:bundleLibCompileToJarDebug
+> Task :react-native-picker_picker:mergeDebugShaders
+> Task :react-native-picker_picker:compileDebugShaders NO-SOURCE
+> Task :react-native-picker_picker:generateDebugAssets UP-TO-DATE
+> Task :react-native-picker_picker:mergeDebugAssets
+> Task :react-native-picker_picker:processDebugJavaRes NO-SOURCE
+> Task :react-native-picker_picker:bundleLibRuntimeToJarDebug
+> Task :react-native-picker_picker:mergeDebugJniLibFolders
+> Task :react-native-picker_picker:mergeDebugNativeLibs NO-SOURCE
+> Task :react-native-picker_picker:copyDebugJniLibsProjectOnly
+> Task :react-native-picker_picker:bundleLibRuntimeToDirDebug
+> Task :react-native-vector-icons:compileDebugJavaWithJavac FROM-CACHE
+> Task :react-native-vector-icons:bundleLibCompileToJarDebug
+> Task :react-native-vector-icons:mergeDebugShaders
+> Task :react-native-vector-icons:compileDebugShaders NO-SOURCE
+> Task :react-native-vector-icons:generateDebugAssets UP-TO-DATE
+> Task :react-native-vector-icons:mergeDebugAssets
+> Task :react-native-vector-icons:processDebugJavaRes NO-SOURCE
+> Task :react-native-vector-icons:bundleLibRuntimeToJarDebug
+> Task :react-native-vector-icons:mergeDebugJniLibFolders
+> Task :react-native-vector-icons:bundleLibRuntimeToDirDebug
+> Task :react-native-vector-icons:mergeDebugNativeLibs NO-SOURCE
+> Task :react-native-vector-icons:copyDebugJniLibsProjectOnly
+> Task :react-native-community_datetimepicker:compileDebugJavaWithJavac FROM-CACHE
+> Task :react-native-community_datetimepicker:mergeDebugShaders
+> Task :react-native-community_datetimepicker:bundleLibCompileToJarDebug
+> Task :react-native-community_datetimepicker:compileDebugShaders NO-SOURCE
+> Task :react-native-community_datetimepicker:generateDebugAssets UP-TO-DATE
+> Task :react-native-community_datetimepicker:mergeDebugAssets
+> Task :react-native-community_datetimepicker:processDebugJavaRes NO-SOURCE
+> Task :react-native-community_datetimepicker:bundleLibRuntimeToJarDebug
+> Task :react-native-community_datetimepicker:mergeDebugJniLibFolders
+> Task :react-native-community_datetimepicker:bundleLibRuntimeToDirDebug
+> Task :react-native-community_datetimepicker:mergeDebugNativeLibs NO-SOURCE
+> Task :react-native-community_datetimepicker:copyDebugJniLibsProjectOnly
+> Task :react-native-worklets:compileDebugJavaWithJavac FROM-CACHE
+> Task :react-native-worklets:bundleLibCompileToJarDebug
+> Task :react-native-worklets:mergeDebugShaders
+> Task :react-native-worklets:compileDebugShaders NO-SOURCE
+> Task :react-native-worklets:generateDebugAssets UP-TO-DATE
+> Task :react-native-worklets:mergeDebugAssets
+> Task :react-native-health-connect:compileDebugKotlin FROM-CACHE
+> Task :react-native-worklets:bundleLibRuntimeToJarDebug
+> Task :react-native-worklets:processDebugJavaRes NO-SOURCE
+> Task :react-native-health-connect:javaPreCompileDebug FROM-CACHE
+> Task :react-native-worklets:bundleLibRuntimeToDirDebug
+> Task :react-native-reanimated:compileDebugJavaWithJavac FROM-CACHE
+> Task :react-native-svg:compileDebugJavaWithJavac FROM-CACHE
+> Task :react-native-reanimated:bundleLibCompileToJarDebug
+> Task :react-native-reanimated:bundleLibRuntimeToJarDebug
+> Task :react-native-svg:mergeDebugShaders
+> Task :react-native-svg:compileDebugShaders NO-SOURCE
+> Task :react-native-svg:generateDebugAssets UP-TO-DATE
+> Task :react-native-health-connect:compileDebugJavaWithJavac FROM-CACHE
+> Task :react-native-svg:mergeDebugAssets
+> Task :react-native-health-connect:bundleLibCompileToJarDebug
+> Task :react-native-svg:processDebugJavaRes NO-SOURCE
+> Task :react-native-health-connect:mergeDebugShaders
+> Task :react-native-health-connect:compileDebugShaders NO-SOURCE
+> Task :react-native-health-connect:generateDebugAssets UP-TO-DATE
+> Task :react-native-reanimated:bundleLibRuntimeToDirDebug
+> Task :react-native-svg:bundleLibCompileToJarDebug
+> Task :react-native-health-connect:mergeDebugAssets
+> Task :react-native-svg:mergeDebugJniLibFolders
+> Task :react-native-svg:mergeDebugNativeLibs NO-SOURCE
+> Task :react-native-svg:copyDebugJniLibsProjectOnly
+> Task :react-native-svg:bundleLibRuntimeToJarDebug
+> Task :react-native-health-connect:processDebugJavaRes
+> Task :react-native-health-connect:bundleLibRuntimeToJarDebug
+> Task :react-native-health-connect:mergeDebugJniLibFolders
+> Task :react-native-health-connect:mergeDebugNativeLibs NO-SOURCE
+> Task :react-native-health-connect:copyDebugJniLibsProjectOnly
+> Task :react-native-health-connect:bundleLibRuntimeToDirDebug
+> Task :react-native-svg:bundleLibRuntimeToDirDebug
+> Task :react-native-safe-area-context:compileDebugKotlin FROM-CACHE
+> Task :react-native-safe-area-context:javaPreCompileDebug FROM-CACHE
+> Task :react-native-safe-area-context:compileDebugJavaWithJavac FROM-CACHE
+> Task :react-native-safe-area-context:bundleLibCompileToJarDebug
+> Task :react-native-safe-area-context:mergeDebugShaders
+> Task :react-native-safe-area-context:compileDebugShaders NO-SOURCE
+> Task :react-native-safe-area-context:generateDebugAssets UP-TO-DATE
+> Task :react-native-safe-area-context:mergeDebugAssets
+> Task :react-native-safe-area-context:processDebugJavaRes
+> Task :react-native-safe-area-context:bundleLibRuntimeToJarDebug
+> Task :react-native-safe-area-context:mergeDebugJniLibFolders
+> Task :react-native-safe-area-context:mergeDebugNativeLibs NO-SOURCE
+> Task :react-native-safe-area-context:bundleLibRuntimeToDirDebug
+> Task :react-native-safe-area-context:copyDebugJniLibsProjectOnly
+> Task :expo-modules-core:compileDebugKotlin FROM-CACHE
+> Task :expo-modules-core:javaPreCompileDebug FROM-CACHE
+> Task :react-native-screens:compileDebugKotlin FROM-CACHE
+> Task :react-native-screens:javaPreCompileDebug FROM-CACHE
+> Task :react-native-worklets:configureCMakeDebug[arm64-v8a]
+
+> Task :app:processDebugMainManifest FAILED
+/home/miguel/Documents/GitHub/iskoletaMobile/android/app/src/debug/AndroidManifest.xml Error:
+	uses-sdk:minSdkVersion 24 cannot be smaller than version 26 declared in library [androidx.health.connect:connect-client:1.1.0-alpha11] /home/miguel/.gradle/caches/8.14.3/transforms/a24bca9a6a3cf17728173f2d8818fbc3/transformed/connect-client-1.1.0-alpha11/AndroidManifest.xml as the library might be using APIs not available in 24
+	Suggestion: use a compatible library with a minSdk of at most 24,
+		or increase this project's minSdk version to at least 26,
+		or use tools:overrideLibrary="androidx.health.connect.client" to force usage (may lead to runtime failures)
+
+See https://developer.android.com/r/studio-ui/build/manifest-merger for more information about the manifest merger.
+
+
+> Task :react-native-worklets:configureCMakeDebug[armeabi-v7a]
+> Task :app:mergeDebugResources
+
+> Task :expo-modules-core:compileDebugJavaWithJavac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :react-native-screens:compileDebugJavaWithJavac
+
+[Incubating] Problems report is available at: file:///home/miguel/Documents/GitHub/iskoletaMobile/android/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:processDebugMainManifest'.
+> Manifest merger failed : uses-sdk:minSdkVersion 24 cannot be smaller than version 26 declared in library [androidx.health.connect:connect-client:1.1.0-alpha11] /home/miguel/.gradle/caches/8.14.3/transforms/a24bca9a6a3cf17728173f2d8818fbc3/transformed/connect-client-1.1.0-alpha11/AndroidManifest.xml as the library might be using APIs not available in 24
+  	Suggestion: use a compatible library with a minSdk of at most 24,
+  		or increase this project's minSdk version to at least 26,
+  		or use tools:overrideLibrary="androidx.health.connect.client" to force usage (may lead to runtime failures)
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 3m 17s
+310 actionable tasks: 129 executed, 157 from cache, 24 up-to-date
+Error: /home/miguel/Documents/GitHub/iskoletaMobile/android/gradlew app:assembleDebug -x lint -x test --configure-on-demand --build-cache -PreactNativeDevServerPort=8081 -PreactNativeArchitectures=arm64-v8a,armeabi-v7a exited with non-zero code: 1
+Error: /home/miguel/Documents/GitHub/iskoletaMobile/android/gradlew app:assembleDebug -x lint -x test --configure-on-demand --build-cache -PreactNativeDevServerPort=8081 -PreactNativeArchitectures=arm64-v8a,armeabi-v7a exited with non-zero code: 1
+    at ChildProcess.completionListener (/home/miguel/Documents/GitHub/iskoletaMobile/node_modules/@expo/spawn-async/src/spawnAsync.ts:67:13)
+    at Object.onceWrapper (node:events:639:26)
+    at ChildProcess.emit (node:events:524:28)
+    at maybeClose (node:internal/child_process:1104:16)
+    at Process.ChildProcess._handle.onexit (node:internal/child_process:304:5)
+    ...
+    at spawnAsync (/home/miguel/Documents/GitHub/iskoletaMobile/node_modules/@expo/spawn-async/src/spawnAsync.ts:28:21)
+    at spawnGradleAsync (/home/miguel/Documents/GitHub/iskoletaMobile/node_modules/expo/node_modules/@expo/cli/src/start/platforms/android/gradle.ts:134:28)
+    at assembleAsync (/home/miguel/Documents/GitHub/iskoletaMobile/node_modules/expo/node_modules/@expo/cli/src/start/platforms/android/gradle.ts:83:16)
+    at runAndroidAsync (/home/miguel/Documents/GitHub/iskoletaMobile/node_modules/expo/node_modules/@expo/cli/src/run/android/runAndroidAsync.ts:62:24)

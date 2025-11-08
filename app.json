@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "ISKOLETA+",
+    "slug": "iskoleeta-plus",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "iskoleeta",
+    "userInterfaceStyle": "automatic",
+    "androidStatusBar": {
+      "barStyle": "light-content",
+      "backgroundColor": "#0F172A"
+    },
+    "android": {
+      "package": "com.iskoleta.mobile",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0F172A"
+      },
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE"
+      ],
+      "minSdkVersion": 29
+    },
+    "plugins": [
+      [
+        "expo-health-connect",
+        {
+          "healthPermissions": [
+            "Steps",
+            "HeartRate",
+            "SleepSession",
+            "ActiveCaloriesBurned",
+            "TotalCaloriesBurned",
+            "Distance"
+          ]
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 29,
+            "extraMavenRepos": [
+              "https://maven.google.com/"
+            ]
+          }
+        }
+      ],
+      "expo-font"
+    ],
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "experiments": {
+      "tsconfigPaths": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "a65ca0f3-393f-405f-866c-98449cbdb75b"
+      }
+    }
+  }
+}

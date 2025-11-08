@@ -1,0 +1,63 @@
+{
+  "compilerOptions": {
+    "target": "es2017",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "allowJs": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "isolatedModules": true,
+    "resolveJsonModule": true,
+    "strict": true,
+    "baseUrl": "./",
+    "types": [
+      "jest",
+      "react",
+      "react-native"
+    ],
+    "lib": [
+      "ES2017",
+      "DOM"
+    ],
+    "paths": {
+      "@api/*": [
+        "src/api/*"
+      ],
+      "@health/*": [
+        "src/health/*"
+      ],
+      "@features/*": [
+        "src/features/*"
+      ],
+      "@components/*": [
+        "src/components/*"
+      ],
+      "@background/*": [
+        "src/background/*"
+      ],
+      "@services/*": [
+        "src/services/*"
+      ],
+      "@storage/*": [
+        "src/storage/*"
+      ],
+      "@config/*": [
+        "src/config/*"
+      ],
+      "@screens/*": [
+        "src/screens/*"
+      ]
+    }
+  },
+  "include": [
+    "src",
+    "App.tsx",
+    "index.js"
+  ],
+  "exclude": [
+    "node_modules",
+    "babel.config.js"
+  ],
+  "extends": "expo/tsconfig.base"
+}
